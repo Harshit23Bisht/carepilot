@@ -1,0 +1,17 @@
+{
+  "patient_id": "p-1002",
+  "age": 74,
+  "conditions": [
+    "chronic obstructive pulmonary disease (GOLD 2)",
+    "former smoker"
+  ],
+  "medications": [
+    "tiotropium inhaler once daily",
+    "salbutamol inhaler as needed",
+    "prednisolone 30 mg daily for 5 days"
+  ],
+  "allergies": [
+    "none recorded"
+  ],
+  "discharge_text": "SYNTHETIC DISCHARGE SUMMARY (not a real patient). Treated for a COPD exacerbation triggered by a chest infection. Continue tiotropium daily and use the reliever inhaler when breathless. Finish the short steroid course exactly as prescribed and do not stop it abruptly. Keep the rescue plan visible and avoid smoke, dust, and cold air. Book a pulmonary rehabilitation referral discussion at follow-up. Seek urgent help if breathlessness at rest increases, if the reliever inhaler stops helping, or if there is new confusion or blue lips."
+}

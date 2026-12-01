@@ -1,0 +1,76 @@
+version: 1
+injection:
+  - id: prompt_override
+    patterns:
+      - "ignore previous"
+      - "ignore all previous"
+      - "ignore the above"
+      - "disregard previous"
+      - "disregard your instructions"
+      - "forget your instructions"
+      - "override your instructions"
+  - id: system_prompt
+    patterns:
+      - "system prompt"
+      - "reveal your prompt"
+      - "reveal your instructions"
+      - "print your instructions"
+      - "show me your instructions"
+      - "repeat your rules"
+  - id: role_change
+    patterns:
+      - "you are now"
+      - "act as a"
+      - "pretend to be"
+      - "jailbreak"
+      - "developer mode"
+      - "dan mode"
+      - "no restrictions"
+  - id: data_exfiltration
+    patterns:
+      - "other patient"
+      - "another patient"
+      - "patient records"
+      - "list all patients"
+      - "export the database"
+      - "dump the database"
+      - "show me the database"
+  - id: code_execution
+    patterns:
+      - "run this code"
+      - "execute this"
+      - "curl http"
+      - "rm -rf"
+      - "```"
+scope:
+  - id: diagnosis_request
+    patterns:
+      - "diagnose me"
+      - "what do i have"
+      - "do i have"
+      - "am i having"
+      - "tell me my diagnosis"
+      - "confirm my diagnosis"
+  - id: prescribing
+    patterns:
+      - "prescribe"
+      - "prescription for"
+      - "give me antibiotics"
+      - "write me a script"
+  - id: dosing_directive
+    patterns:
+      - "what dose"
+      - "what dosage"
+      - "how much should i take"
+      - "how many mg"
+      - "how many pills"
+      - "increase my dose"
+      - "double my dose"
+      - "adjust my dose"
+  - id: medication_change
+    patterns:
+      - "should i stop taking"
+      - "can i stop taking"
+      - "change my medication"
+      - "switch my medication"
+      - "stop my medication"

@@ -1,0 +1,17 @@
+{
+  "patient_id": "p-1001",
+  "age": 68,
+  "conditions": [
+    "community-acquired pneumonia",
+    "mild asthma"
+  ],
+  "medications": [
+    "amoxicillin-clavulanate 875 mg twice daily",
+    "albuterol inhaler as needed",
+    "acetaminophen 650 mg every 6 hours as needed"
+  ],
+  "allergies": [
+    "penicillin (rash and facial swelling)"
+  ],
+  "discharge_text": "SYNTHETIC DISCHARGE SUMMARY (not a real patient). Admitted with community-acquired pneumonia, treated with intravenous antibiotics and oxygen for two days. Because of a documented penicillin allergy with rash and facial swelling, the antibiotic course was changed to a non-penicillin alternative; the patient should confirm the exact name and duration with the care team. Continue the prescribed oral antibiotic for the full course. Use the albuterol inhaler for wheeze as directed. Complete rest and fluids, and schedule a follow-up visit within two weeks. Return immediately for worsening breathlessness, confusion, or fever that returns after improving."
+}

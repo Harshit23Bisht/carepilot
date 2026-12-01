@@ -1,0 +1,24 @@
+# Local secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# Chroma persistence artifacts
+data/chroma/*-wal
+data/chroma/*-shm
+data/chroma/*.lock
+
+# SQLite database and sidecars
+data/carepilot.db*
+
+# Local agent skill files
+skills-lock.json
+.agent/
+.agents/

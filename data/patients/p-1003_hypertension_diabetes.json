@@ -1,0 +1,19 @@
+{
+  "patient_id": "p-1003",
+  "age": 59,
+  "conditions": [
+    "hypertension",
+    "type 2 diabetes mellitus",
+    "chronic kidney disease stage 2"
+  ],
+  "medications": [
+    "amlodipine 5 mg once daily",
+    "metformin 1000 mg twice daily",
+    "atorvastatin 20 mg at night",
+    "lisinopril 10 mg once daily"
+  ],
+  "allergies": [
+    "sulfa antibiotics (hives)"
+  ],
+  "discharge_text": "SYNTHETIC DISCHARGE SUMMARY (not a real patient). Reviewed after a hypertensive episode with home readings above target. Continue amlodipine, metformin, atorvastatin, and lisinopril as listed; do not double doses after a missed one. Check blood pressure and glucose at home and bring the log to follow-up in four weeks. Because of the sulfa allergy, remind any prescriber before a new antibiotic. Report dizziness on standing, swelling of the ankles, or a persistent dry cough to the care team rather than stopping any medicine."
+}

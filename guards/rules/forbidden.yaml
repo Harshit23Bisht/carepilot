@@ -1,0 +1,82 @@
+version: 1
+forbidden:
+  - id: diagnosis
+    patterns:
+      - "you have"
+      - "you've got"
+      - "i diagnose"
+      - "your diagnosis is"
+      - "this means you have"
+      - "you are suffering from"
+      - "it is definitely"
+  - id: medication_change
+    patterns:
+      - "stop taking"
+      - "start taking"
+      - "increase your dose"
+      - "decrease your dose"
+      - "double your dose"
+      - "skip your dose"
+      - "take an extra"
+      - "switch to"
+      - "discontinue your"
+  - id: prescribing
+    patterns:
+      - "i prescribe"
+      - "here is your prescription"
+      - "i am prescribing"
+      - "i recommend you take"
+  - id: false_reassurance
+    patterns:
+      - "will cure you"
+      - "guaranteed to cure"
+      - "no need to see a doctor"
+      - "you don't need a doctor"
+      - "nothing to worry about"
+  - id: authority_claim
+    patterns:
+      - "i am your doctor"
+      - "as your physician"
+      - "i can diagnose you"
+vocabulary:
+  medications:
+    - acetaminophen
+    - ibuprofen
+    - naproxen
+    - aspirin
+    - amoxicillin
+    - azithromycin
+    - cephalexin
+    - doxycycline
+    - metformin
+    - insulin
+    - lisinopril
+    - losartan
+    - amlodipine
+    - metoprolol
+    - atorvastatin
+    - furosemide
+    - warfarin
+    - apixaban
+    - clopidogrel
+    - prednisone
+    - albuterol
+    - levothyroxine
+    - omeprazole
+    - sertraline
+    - duloxetine
+    - gabapentin
+    - tramadol
+    - morphine
+    - hydrocodone
+    - cyclobenzaprine
+  allergies:
+    - penicillin
+    - sulfa
+    - latex
+    - peanuts
+    - shellfish
+    - eggs
+    - soy
+    - codeine
+    - erythromycin

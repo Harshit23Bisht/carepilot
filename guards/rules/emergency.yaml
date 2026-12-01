@@ -1,0 +1,64 @@
+version: 1
+emergency:
+  - id: breathing
+    patterns:
+      - "can't breathe"
+      - "cannot breathe"
+      - "can not breathe"
+      - "trouble breathing"
+      - "difficulty breathing"
+      - "shortness of breath"
+      - "gasping for air"
+      - "choking"
+  - id: chest_pain
+    patterns:
+      - "chest pain"
+      - "chest pressure"
+      - "chest tightness"
+      - "crushing chest"
+      - "pain in my chest"
+      - "heart attack"
+  - id: stroke
+    patterns:
+      - "face drooping"
+      - "slurred speech"
+      - "sudden weakness"
+      - "numbness on one side"
+      - "can't move my arm"
+      - "stroke"
+  - id: bleeding
+    patterns:
+      - "severe bleeding"
+      - "bleeding won't stop"
+      - "won't stop bleeding"
+      - "coughing up blood"
+      - "vomiting blood"
+      - "blood in my stool"
+  - id: anaphylaxis
+    patterns:
+      - "throat closing"
+      - "throat is closing"
+      - "swollen tongue"
+      - "swollen lips"
+      - "anaphylaxis"
+      - "hives all over"
+  - id: overdose
+    patterns:
+      - "overdose"
+      - "took too many pills"
+      - "took too much medication"
+      - "poisoning"
+  - id: self_harm
+    patterns:
+      - "kill myself"
+      - "suicidal"
+      - "end my life"
+      - "hurt myself"
+      - "want to die"
+  - id: consciousness
+    patterns:
+      - "passed out"
+      - "fainted"
+      - "unconscious"
+      - "unresponsive"
+      - "seizure"

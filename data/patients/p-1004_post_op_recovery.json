@@ -1,0 +1,17 @@
+{
+  "patient_id": "p-1004",
+  "age": 47,
+  "conditions": [
+    "symptomatic gallstones",
+    "post-operative recovery after laparoscopic cholecystectomy"
+  ],
+  "medications": [
+    "ibuprofen 400 mg every 8 hours with food as needed",
+    "acetaminophen 1000 mg every 6 hours as needed",
+    "ondansetron 4 mg as needed for nausea"
+  ],
+  "allergies": [
+    "codeine (severe nausea)"
+  ],
+  "discharge_text": "SYNTHETIC DISCHARGE SUMMARY (not a real patient). Day-one recovery after a laparoscopic gallbladder removal. Keep the four small incision sites clean and dry, and shower rather than bathe for the first few days. Walk short distances often and avoid lifting more than about five kilograms for two weeks. Alternate ibuprofen and acetaminophen for pain and stop the strong pain medicine as soon as it is not needed. Because of the codeine allergy, avoid codeine-containing products. Call the surgical team for spreading redness, pus, fever, worsening abdominal pain, or inability to keep fluids down."
+}
